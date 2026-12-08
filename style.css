@@ -255,11 +255,6 @@ h2 {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.98rem;
-  letter-spacing: -0.01em;
 }
 
 /* Tight optical crop around the centered 'ae' glyph inside 1000x1000 logo.png */
@@ -294,10 +289,6 @@ h2 {
 .logo-mark-sm img {
   width: 82px;
   height: 82px;
-}
-
-.brand-text {
-  color: var(--text);
 }
 
 .nav-links {
